@@ -5,12 +5,14 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇷 土耳其 (Turkey) 01 - xiaohe
-  type: ss
-  server: 107.181.155.27
-  port: 2089
-  cipher: chacha20-ietf-poly1305
-  password: lZZzfo1mqH7PqnloAogdi2XBhlgiofMy
+  type: vless
+  server: 212.115.103.143
+  port: 443
+  uuid: 81fca083-427c-4832-b8c8-b6186ce544ee
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: red.sorixset.ir
 proxy-groups:
 - name: PROXIES
   type: select
