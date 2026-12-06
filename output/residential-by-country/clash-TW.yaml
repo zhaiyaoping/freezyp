@@ -4,30 +4,31 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇮🇷 IR 01 - xiaohe
+- name: 🇹🇼 中国台湾 (Taiwan) 01 (家宽) - xiaohe
   type: vless
-  server: gery.dimoby.ir
-  port: 80
-  uuid: 3b91c6b2-d867-43ff-be4b-5d0fea797110
+  server: tww.cf.877774.xyz
+  port: 443
+  uuid: 2c366360-0333-4738-9423-6d5b378e3594
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
+  servername: tw1.bbusxxxh.top
   network: ws
   ws-opts:
-    path: /WEbSOCKLET
+    path: /images
     headers:
-      Host: gery.dimoby.ir
+      Host: tw1.bbusxxxh.top
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇮🇷 IR 01 - xiaohe
+  - 🇹🇼 中国台湾 (Taiwan) 01 (家宽) - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇮🇷 IR 01 - xiaohe
+  - 🇹🇼 中国台湾 (Taiwan) 01 (家宽) - xiaohe
 rules:
 - MATCH,PROXIES
