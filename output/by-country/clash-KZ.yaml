@@ -18,7 +18,7 @@ proxies:
   ws-opts:
     path: /vmess/
     headers:
-      Host: ''
+      Host: google.com
 - name: 🇰🇿 KZ 02 - xiaohe
   type: vless
   server: 38.107.234.57
