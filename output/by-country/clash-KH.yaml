@@ -49,13 +49,6 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇰🇭 KH 05 - xiaohe
-  type: ss
-  server: 164.37.216.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇰🇭 KH 06 - xiaohe
   type: vmess
   server: 164.37.216.17
   port: 1270
@@ -66,6 +59,13 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇰🇭 KH 06 - xiaohe
+  type: ss
+  server: 164.37.216.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇰🇭 KH 07 - xiaohe
   type: vmess
   server: 164.37.216.8
@@ -78,13 +78,6 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇰🇭 KH 08 - xiaohe
-  type: ss
-  server: 164.37.216.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇰🇭 KH 09 - xiaohe
   type: vmess
   server: 164.37.216.17
   port: 1270
@@ -95,6 +88,13 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇰🇭 KH 09 - xiaohe
+  type: ss
+  server: 164.37.216.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
